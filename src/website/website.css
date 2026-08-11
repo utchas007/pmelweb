@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+.glass-card {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.62));
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 700ms ease, transform 700ms ease;
+}
+
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.inorizon-credit {
+  isolation: isolate;
+  overflow: hidden;
+  position: relative;
+  transition: transform 300ms cubic-bezier(.2, .8, .2, 1), border-color 300ms ease, box-shadow 300ms ease;
+}
+
+.inorizon-credit::before {
+  background: linear-gradient(105deg, transparent 25%, rgba(255, 255, 255, .04) 40%, rgba(165, 243, 252, .28) 50%, rgba(255, 255, 255, .04) 60%, transparent 75%);
+  content: '';
+  inset: -35% -55%;
+  pointer-events: none;
+  position: absolute;
+  transform: translateX(-70%) skewX(-14deg);
+  z-index: -1;
+}
+
+.inorizon-credit:hover {
+  border-color: rgba(165, 243, 252, .48);
+  box-shadow: 0 10px 30px rgba(8, 145, 178, .13), 0 0 20px rgba(103, 232, 249, .08);
+  transform: translateY(-2px);
+}
+
+.inorizon-credit:hover::before {
+  animation: inorizon-light-sweep 900ms cubic-bezier(.2, .7, .2, 1);
+}
+
+.inorizon-credit:hover .inorizon-mark {
+  animation: inorizon-mark-glow 750ms ease both;
+}
+
+.inorizon-credit:hover .inorizon-ai-mark {
+  animation-delay: 80ms;
+}
+
+@keyframes inorizon-light-sweep {
+  from { transform: translateX(-70%) skewX(-14deg); }
+  to { transform: translateX(70%) skewX(-14deg); }
+}
+
+@keyframes inorizon-mark-glow {
+  0%, 100% { transform: scale(1); }
+  45% {
+    border-color: rgba(165, 243, 252, .9);
+    box-shadow: 0 0 18px rgba(103, 232, 249, .26);
+    transform: scale(1.07);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .inorizon-credit,
+  .inorizon-credit .inorizon-mark {
+    transition: none;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+
+  .inorizon-credit:hover {
+    transform: none;
+  }
+
+  .inorizon-credit:hover::before,
+  .inorizon-credit:hover .inorizon-mark {
+    animation: none;
+  }
+}
