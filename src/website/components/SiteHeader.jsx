@@ -32,7 +32,7 @@ export function SiteHeader() {
             </a>
           ))}
         </nav>
-        <a href="https://pmel.ai/app" className="rounded-xl bg-slate-950 px-4 py-2 text-sm font-semibold text-white shadow-lg shadow-slate-300/60 transition hover:-translate-y-0.5 hover:bg-slate-800">
+        <a href="https://app.pmel.ai" className="rounded-xl bg-slate-950 px-4 py-2 text-sm font-semibold text-white shadow-lg shadow-slate-300/60 transition hover:-translate-y-0.5 hover:bg-slate-800">
           Open App
         </a>
       </div>
