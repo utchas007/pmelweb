@@ -80,7 +80,7 @@ export function HeroSection() {
               PMEL AI System turns project data into actionable intelligence with automated summaries, risk signals, and management-ready recommendations.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <a href="https://pmel.ai/app" className="inline-flex items-center gap-2 rounded-xl bg-emerald-500 px-5 py-3 text-sm font-bold text-white shadow-lg shadow-emerald-900/25 transition hover:-translate-y-0.5 hover:bg-emerald-600">
+              <a href="https://app.pmel.ai" className="inline-flex items-center gap-2 rounded-xl bg-emerald-500 px-5 py-3 text-sm font-bold text-white shadow-lg shadow-emerald-900/25 transition hover:-translate-y-0.5 hover:bg-emerald-600">
                 Launch Workspace <ArrowRight className="h-4 w-4" />
               </a>
               <a href="#contact" className="rounded-xl border border-white/25 bg-white/10 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/20">
